@@ -4,6 +4,14 @@ All notable changes to this project are documented here. This file is maintained
 automatically by [semantic-release](https://github.com/semantic-release/semantic-release)
 on every release to `main`.
 
+## [0.4.40](https://github.com/bauer-group/CS-RabbitMQ/compare/v0.4.39...v0.4.40) (2026-12-15)
+
+### 🔧 Maintenance
+
+* **deps:** update base image rabbitmq [skip ci] ([50a5ee0](https://github.com/bauer-group/CS-RabbitMQ/commit/50a5ee0428d01524af6a6950a9b6d007678ba077))
+* update Dockerfile version to 0.4.39 ([eb7c2b9](https://github.com/bauer-group/CS-RabbitMQ/commit/eb7c2b9c19c15af5e6301604b7cc3e850237c669))
+* update Dockerfile version to 0.4.39 ([23e9fc7](https://github.com/bauer-group/CS-RabbitMQ/commit/23e9fc77b0180edb5d9d004817377459f8a2110f))
+
 ## [0.4.39](https://github.com/bauer-group/CS-RabbitMQ/compare/v0.4.38...v0.4.39) (2026-12-12)
 
 ### 🔧 Maintenance
